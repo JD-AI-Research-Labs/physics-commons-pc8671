@@ -1,0 +1,5 @@
+Integral upper sum (numerator, denominator): 473586604447 2048000000000
+Certified closed subintervals of [1, 81]: 4578
+Smallest accepted width: 1/2048
+Smallest certified margin in billionths: 1528
+PASS: strict scalar inequality for every real b >= 1
